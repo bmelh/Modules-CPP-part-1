@@ -1,20 +1,21 @@
+#ifndef HUMANA_HPP
+#define HUMANA_HPP
 
-    class HumanA()
-    {
-        private :
+#include <string>
+#include <iostream>
+#include "Weapon.hpp"
 
-        std::string name;
-        Weapon& weapon;
+class HumanA
+{
+	private:
+		std::string _name;
+		Weapon& _weapon;
 
-        public:
+	public:
+		HumanA(const std::string& name, Weapon& weapon);
+		~HumanA();
 
-        HumanA(std::string name, Weapon& weapon)
-        {
-            
-        };
+		void attack() const;
+};
 
-        void attack()
-        {
-            std::cout << name << "attacks with" << type << std::endl;
-        };
-    }
+#endif

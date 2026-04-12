@@ -1,21 +1,19 @@
+#ifndef WEAPON_HPP
+#define WEAPON_HPP
 
-class Weapon ()
+#include <string>
+
+class Weapon
 {
-    private :
+	private:
+		std::string _type;
 
-    std::string type;
+	public:
+		Weapon(const std::string& type);
+		~Weapon();
 
-    public :
+		const std::string& getType() const;
+		void setType(const std::string& type);
+};
 
-    void weapon(std::string );
-    const std::string& getType const()
-    {
-        setType();
-        return(type);
-    };
-
-    void setType(std::strign setter)
-    {
-        type = setter;
-    };
-}
+#endif
